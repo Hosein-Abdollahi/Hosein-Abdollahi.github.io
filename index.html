@@ -129,6 +129,14 @@ h1{margin:0;font:400 clamp(64px,9.6vw,184px)/.9 UnifrakturMaguntia,serif;text-wr
 .pcard.sealed h3,.pcard.sealed p{color:var(--soft)}
 .apanel.live{pointer-events:auto}
 @media(max-width:860px){.pcard h3{font-size:38px}.pcard p{font-size:15px}}
+@media(max-width:860px){
+  #ap2 .stats div{padding:16px 10px;text-align:center}
+  #ap2 .stats dt{font-size:11px;white-space:normal;line-height:1.3;min-height:2.6em}
+  #ap2 .stats dd{font-size:22px;white-space:nowrap}
+  #ap2 .stats small{font-size:.55em}
+  .pcard h3{font-size:34px}
+  #ap3 li{font-size:12px;padding:6px 7px}
+}
 footer{padding:40px max(5vw,16px) 56px;display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;border-top:1px solid rgba(239,230,214,.25);background:var(--ox2)}
 footer nav{display:flex;flex-wrap:wrap;gap:24px}
 footer a{display:inline-flex;align-items:center;min-height:44px}
@@ -446,7 +454,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     const aw=670*s,acx=ox+FOCUS*s;
     const boxTop=Math.max(oy+230*s,(narrow?70:90)*dpr),boxBot=H-(narrow?44:60)*dpr;
     const boxW=Math.min(aw*.8,W-40*dpr),boxH=boxBot-boxTop;
-    const win=[[.5,.6],[.63,.73],[.76,.86],[.89,1.2]];
+    const win=[[.5,.6],[.63,.73],[.76,.86],[.89,.995]];
     panels.forEach((el,i)=>{
       const [a0,a1]=win[i],o=band(pa,a0,a0+.04)*(1-band(pa,a1-.04,a1));
       el.style.opacity=o;el.classList.toggle('live',o>.6);
